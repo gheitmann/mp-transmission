@@ -7,8 +7,9 @@ AnyCPU, so the same DLL runs in both clients.
 
 ## Installation
 
-Ready-made package: `dist/mptransmission.mpe1` - install it from MediaPortal Configuration via
-*Extensions -> File -> Install package*.
+Ready-made package: `dist/mptransmission-0.5.0.1-MP139.mpe1` - install it from MediaPortal
+Configuration via *Extensions -> File -> Install package*. The package ships the plugin
+DLLs only; the window layouts are maintained by the MediaPortal 1.39 skin projects.
 
 ## Building
 
