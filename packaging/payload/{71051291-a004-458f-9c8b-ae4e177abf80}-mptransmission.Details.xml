@@ -17,7 +17,7 @@
     <control>
       <description>Overlay Image</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>0</posX>
       <posY>0</posY>
       <width>1280</width>
@@ -28,7 +28,7 @@
     <control>
       <description>Overlay Image</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>0</posX>
       <posY>0</posY>
       <width>1280</width>
@@ -39,7 +39,7 @@
     <control>
       <description>Background Box</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>40</posX>
       <posY>100</posY>
       <width>1200</width>
@@ -48,7 +48,7 @@
       <colordiffuse>90ffffff</colordiffuse>
     </control>
     <control>
-      <id>1</id>
+      <id>0</id>
       <description>Top Title Background</description>
       <type>image</type>
       <posX>77</posX>
@@ -61,13 +61,13 @@
       <animation effect="fade" time="150">WindowClose</animation>
     </control>
     <control>
-      <id>1</id>
+      <id>0</id>
       <type>fadelabel</type>
       <description>Top Title</description>
       <posX>493</posX>
       <posY>13</posY>
       <width>350</width>
-      <font>mediastream12c</font>
+      <font>font12</font>
       <align>right</align>
       <visible>yes</visible>
       <label>mp-transmission</label>
@@ -76,7 +76,7 @@
       <animation effect="fade" time="150">WindowClose</animation>
     </control>
     <control>
-      <id>1</id>
+      <id>0</id>
       <description>Top Title Background</description>
       <type>image</type>
       <posX>450</posX>
@@ -89,13 +89,13 @@
       <animation effect="fade" time="150">WindowClose</animation>
     </control>
     <control>
-      <id>1</id>
+      <id>0</id>
       <type>fadelabel</type>
       <description>Top Title</description>
       <posX>830</posX>
       <posY>13</posY>
       <width>350</width>
-      <font>mediastream12c</font>
+      <font>font12</font>
       <align>right</align>
       <visible>yes</visible>
       <label>torrent details</label>
@@ -112,14 +112,14 @@
       <posX>500</posX>
       <posY>125</posY>
       <label>Torrent Details</label>
-      <font>mediastream12c</font>
+      <font>font12</font>
       <textcolor>ff006698</textcolor>
       <visible>true</visible>
     </control>
     <control>
       <description>text label</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>250</posX>
       <posY>200</posY>
       <label>Name: #mptransmission.Details.Name</label>
@@ -129,7 +129,7 @@
     <control>
       <description>text label</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>250</posX>
       <posY>230</posY>
       <label>ETA: #mptransmission.Details.ETA</label>
@@ -139,7 +139,7 @@
     <control>
       <description>text label</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>250</posX>
       <posY>260</posY>
       <label>Download Speed: #mptransmission.Details.DownloadSpeed</label>
@@ -149,7 +149,7 @@
     <control>
       <description>text label</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>250</posX>
       <posY>290</posY>
       <label>Upload Speed: #mptransmission.Details.UploadSpeed</label>
@@ -159,7 +159,7 @@
     <control>
       <description>text label</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>250</posX>
       <posY>320</posY>
       <label>Size: #mptransmission.Details.Size</label>
@@ -169,7 +169,7 @@
     <control>
       <description>text label</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>250</posX>
       <posY>350</posY>
       <label>Peers: #mptransmission.Details.Peers</label>
@@ -179,7 +179,7 @@
     <control>
       <description>text label</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>250</posX>
       <posY>380</posY>
       <label>Seeds: #mptransmission.Details.Seeds</label>
@@ -189,7 +189,7 @@
     <control>
       <description>text label</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>250</posX>
       <posY>410</posY>
       <label>Progress: #mptransmission.Details.Progress</label>

@@ -17,7 +17,7 @@
     <control>
       <description>Overlay Image</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>0</posX>
       <posY>0</posY>
       <width>1280</width>
@@ -28,7 +28,7 @@
     <control>
       <description>Overlay Image</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>0</posX>
       <posY>0</posY>
       <width>1280</width>
@@ -39,7 +39,7 @@
     <control>
       <description>Background Box</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>40</posX>
       <posY>100</posY>
       <width>1200</width>
@@ -48,7 +48,7 @@
       <colordiffuse>90ffffff</colordiffuse>
     </control>
     <control>
-      <id>1</id>
+      <id>0</id>
       <description>Top Title Background</description>
       <type>image</type>
       <posX>77</posX>
@@ -61,13 +61,13 @@
       <animation effect="fade" time="150">WindowClose</animation>
     </control>
     <control>
-      <id>1</id>
+      <id>0</id>
       <type>fadelabel</type>
       <description>Top Title</description>
       <posX>493</posX>
       <posY>13</posY>
       <width>350</width>
-      <font>mediastream12c</font>
+      <font>font12</font>
       <align>right</align>
       <visible>yes</visible>
       <label>mp-transmission</label>
@@ -76,7 +76,7 @@
       <animation effect="fade" time="150">WindowClose</animation>
     </control>
     <control>
-      <id>1</id>
+      <id>0</id>
       <description>Top Title Background</description>
       <type>image</type>
       <posX>450</posX>
@@ -89,13 +89,13 @@
       <animation effect="fade" time="150">WindowClose</animation>
     </control>
     <control>
-      <id>1</id>
+      <id>0</id>
       <type>fadelabel</type>
       <description>Top Title</description>
       <posX>830</posX>
       <posY>13</posY>
       <width>350</width>
-      <font>mediastream12c</font>
+      <font>font12</font>
       <align>right</align>
       <visible>yes</visible>
       <label>statistics</label>
@@ -112,7 +112,7 @@
       <posX>290</posX>
       <posY>210</posY>
       <label>Cumulative</label>
-      <font>mediastream12c</font>
+      <font>font12</font>
       <textcolor>ff006698</textcolor>
       <visible>true</visible>
     </control>
@@ -123,14 +123,14 @@
       <posX>750</posX>
       <posY>210</posY>
       <label>Current Session</label>
-      <font>mediastream12c</font>
+      <font>font12</font>
       <textcolor>ff006698</textcolor>
       <visible>true</visible>
     </control>
     <control>
       <description>text label</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>200</posX>
       <posY>250</posY>
       <label>Total Downloaded: #mptransmission.Stats.TotalDownloads</label>
@@ -140,7 +140,7 @@
     <control>
       <description>text label</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>200</posX>
       <posY>280</posY>
       <label>Total Uploaded: #mptransmission.Stats.TotalUploads</label>
@@ -150,7 +150,7 @@
     <control>
       <description>text label</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>200</posX>
       <posY>310</posY>
       <label>Files Added: #mptransmission.Stats.TotalFiles</label>
@@ -160,7 +160,7 @@
     <control>
       <description>text label</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>200</posX>
       <posY>340</posY>
       <label>Number Of Sessions: #mptransmission.Stats.TotalSession</label>
@@ -170,7 +170,7 @@
     <control>
       <description>text label</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>200</posX>
       <posY>370</posY>
       <label>Up Time: #mptransmission.Stats.TotalSeconds</label>
@@ -183,7 +183,7 @@
     <control>
       <description>text label</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>690</posX>
       <posY>250</posY>
       <label>Total Downloaded: #mptransmission.Stats.cur_TotalDownloads</label>
@@ -193,7 +193,7 @@
     <control>
       <description>text label</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>690</posX>
       <posY>280</posY>
       <label>Total Uploaded: #mptransmission.Stats.cur_TotalUploads</label>
@@ -203,7 +203,7 @@
     <control>
       <description>text label</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>690</posX>
       <posY>310</posY>
       <label>Files Added: #mptransmission.Stats.cur_TotalFiles</label>
@@ -213,7 +213,7 @@
     <control>
       <description>text label</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>690</posX>
       <posY>340</posY>
       <label>Number Of Sessions: #mptransmission.Stats.cur_TotalSession</label>
@@ -223,7 +223,7 @@
     <control>
       <description>text label</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>690</posX>
       <posY>370</posY>
       <label>Up Time: #mptransmission.Stats.cur_TotalSeconds</label>
